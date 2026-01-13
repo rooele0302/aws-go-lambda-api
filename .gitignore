@@ -17,3 +17,36 @@
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# AWS credentials
+.aws/
+aws-credentials.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Additional build outputs
+dist/
+build/
+*.log
+
+# Go workspace
+go.work
+
+# Lambda deployment packages
+*.zip
+bootstrap
